@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Dress - Siirham</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Siirham</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="#" id="logoutBtn" class="nav-link">Logout</a></li>
+                <li><a href="cart.html" class="nav-link cart-icon">Cart (0)</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Product Detail -->
+    <section class="product-detail">
+        <div class="product-detail-container">
+            <div class="product-gallery">
+                <div class="main-image" id="mainImage" style="background-image: url('https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=600&h=700&fit=crop');"></div>
+                <div class="thumbnail-gallery">
+                    <div class="thumbnail" onclick="changeImage(1)" style="background-image: url('https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=100&h=100&fit=crop');"></div>
+                    <div class="thumbnail" onclick="changeImage(2)" style="background-image: url('https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=100&h=100&fit=crop');"></div>
+                    <div class="thumbnail" onclick="changeImage(3)" style="background-image: url('https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=100&h=100&fit=crop');"></div>
+                    <div class="thumbnail" onclick="changeImage(4)" style="background-image: url('https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=100&h=100&fit=crop');"></div>
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h1>Premium Dress</h1>
+                <p class="product-price">$299</p>
+                
+                <div class="product-options">
+                    <div class="option-group">
+                        <h4>Color</h4>
+                        <div class="color-options">
+                            <div class="color-option active" style="background: #C9A3FF;" onclick="selectColor(this)"></div>
+                            <div class="color-option" style="background: #000;" onclick="selectColor(this)"></div>
+                            <div class="color-option" style="background: #fff; border: 2px solid #ddd;" onclick="selectColor(this)"></div>
+                            <div class="color-option" style="background: #ff6b6b;" onclick="selectColor(this)"></div>
+                        </div>
+                    </div>
+
+                    <div class="option-group">
+                        <h4>Size</h4>
+                        <div class="size-options">
+                            <div class="size-option" onclick="selectSize(this)">XS</div>
+                            <div class="size-option active" onclick="selectSize(this)">S</div>
+                            <div class="size-option" onclick="selectSize(this)">M</div>
+                            <div class="size-option" onclick="selectSize(this)">L</div>
+                            <div class="size-option" onclick="selectSize(this)">XL</div>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="cta-button" onclick="addToCart('premium-dress', 'Premium Dress', 299)">Add to Cart</button>
+
+                <div class="product-description">
+                    <h3>Description</h3>
+                    <p>This premium dress combines elegance with comfort, crafted from the finest materials. Perfect for special occasions or professional settings, it features a timeless design that flatters every silhouette.</p>
+                    
+                    <h3 style="margin-top: 2rem;">Features</h3>
+                    <ul style="margin-left: 1rem; line-height: 1.8; color: #666;">
+                        <li>Premium fabric blend</li>
+                        <li>Tailored fit</li>
+                        <li>Machine washable</li>
+                        <li>Available in multiple colors</li>
+                        <li>Sustainable production</li>
+                    </ul>
+
+                    <h3 style="margin-top: 2rem;">Customer Reviews</h3>
+                    <div style="margin-top: 1rem;">
+                        <div style="background: #f9f9f9; padding: 1rem; border-radius: 10px; margin-bottom: 1rem;">
+                            <div style="display: flex; align-items: center; margin-bottom: 0.5rem;">
+                                <span style="color: #C9A3FF; margin-right: 0.5rem;">★★★★★</span>
+                                <strong>Sarah M.</strong>
+                            </div>
+                            <p style="color: #666; margin: 0;">"Absolutely love this dress! The quality is exceptional and it fits perfectly."</p>
+                        </div>
+                        <div style="background: #f9f9f9; padding: 1rem; border-radius: 10px;">
+                            <div style="display: flex; align-items: center; margin-bottom: 0.5rem;">
+                                <span style="color: #C9A3FF; margin-right: 0.5rem;">★★★★★</span>
+                                <strong>Emma L.</strong>
+                            </div>
+                            <p style="color: #666; margin: 0;">"Perfect for both work and evening events. Highly recommend!"</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Siirham</h3>
+                    <p>Premium fashion for the modern lifestyle</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Siirham. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

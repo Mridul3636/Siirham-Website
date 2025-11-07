@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Siirham - Premium Fashion</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">Siirham</a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="shop.html" class="nav-link">Shop</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+                <li><a href="#" id="logoutBtn" class="nav-link">Logout</a></li>
+                <li><a href="cart.html" class="nav-link cart-icon">Cart (0)</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Discover Premium Fashion</h1>
+            <p>Elegant designs crafted for the modern lifestyle</p>
+            <a href="shop.html" class="cta-button">Shop Collection</a>
+        </div>
+        <div class="hero-image">
+            <div class="hero-placeholder"></div>
+        </div>
+    </section>
+
+    <!-- Ladies Collection -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="category-banner" style="background-image: url('https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=1200&h=300&fit=crop');"></div>
+            <h2>Ladies Collection</h2>
+            <div class="product-slider">
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('ladies-1', 'Elegant Dress', 299)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Elegant Dress</h3>
+                        <p class="price">$299</p>
+                    </div>
+                </div>
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('ladies-2', 'Summer Blouse', 199)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Summer Blouse</h3>
+                        <p class="price">$199</p>
+                    </div>
+                </div>
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1591369822096-ffd140ec948f?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('ladies-3', 'Designer Jacket', 399)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Designer Jacket</h3>
+                        <p class="price">$399</p>
+                    </div>
+                </div>
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('ladies-4', 'Luxury Pants', 249)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Luxury Pants</h3>
+                        <p class="price">$249</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gents Collection -->
+    <section class="featured-products" style="background: #fff;">
+        <div class="container">
+            <div class="category-banner" style="background-image: url('https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?w=1200&h=300&fit=crop');"></div>
+            <h2>Gents Collection</h2>
+            <div class="product-slider">
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('gents-1', 'Classic Suit', 599)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Classic Suit</h3>
+                        <p class="price">$599</p>
+                    </div>
+                </div>
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('gents-2', 'Casual Shirt', 149)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Casual Shirt</h3>
+                        <p class="price">$149</p>
+                    </div>
+                </div>
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('gents-3', 'Denim Jacket', 279)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Denim Jacket</h3>
+                        <p class="price">$279</p>
+                    </div>
+                </div>
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('gents-4', 'Formal Trousers', 189)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Formal Trousers</h3>
+                        <p class="price">$189</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kids Collection -->
+    <section class="featured-products">
+        <div class="container">
+            <div class="category-banner" style="background-image: url('https://images.unsplash.com/photo-1503944583220-79d8926ad5e2?w=1200&h=300&fit=crop');"></div>
+            <h2>Kids Collection</h2>
+            <div class="product-slider">
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('kids-1', 'Kids Dress', 129)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Kids Dress</h3>
+                        <p class="price">$129</p>
+                    </div>
+                </div>
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('kids-2', 'Casual Outfit', 99)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Casual Outfit</h3>
+                        <p class="price">$99</p>
+                    </div>
+                </div>
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1596870230751-ebdfce98ec42?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('kids-3', 'Party Wear', 159)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Party Wear</h3>
+                        <p class="price">$159</p>
+                    </div>
+                </div>
+                <div class="shop-product-card">
+                    <div class="shop-product-image" style="background-image: url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=400&h=500&fit=crop');"></div>
+                    <button class="add-to-cart-btn" onclick="addToCart('kids-4', 'Winter Jacket', 139)">Add to Cart</button>
+                    <div class="shop-product-info">
+                        <h3>Winter Jacket</h3>
+                        <p class="price">$139</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <div class="container">
+            <h2>Shop by Category</h2>
+            <div class="category-grid">
+                <div class="category-card">
+                    <div class="category-image"></div>
+                    <h3>Dresses</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-image"></div>
+                    <h3>Tops</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-image"></div>
+                    <h3>Bottoms</h3>
+                </div>
+                <div class="category-card">
+                    <div class="category-image"></div>
+                    <h3>Accessories</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <h2>Stay Updated</h2>
+            <p>Subscribe to our newsletter for exclusive offers and new arrivals</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Siirham</h3>
+                    <p>Premium fashion for the modern lifestyle</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="shop.html">Shop</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Customer Service</h4>
+                    <ul>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Siirham. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
